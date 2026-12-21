@@ -8,10 +8,15 @@
     </td>
   </tr>
 </table>
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Nunito&weight=500&size=18&duration=1&pause=999999&color=D0B7E8&center=true&vCenter=true&width=650&height=30&lines=✧+Computer+Science+Engineering+Graduate+✧" />
   <br/>
  <img src="https://readme-typing-svg.herokuapp.com?font=Nunito&weight=500&size=20&pause=1800&color=EBA0AC&center=true&vCenter=true&width=650&height=35&lines=AI+%7C+Software+Developer+🌷;UI%2FUX+Designer+🌸;Building+beautiful+things+with+code+🌱" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Caveat&weight=400&size=30&pause=1000&color=D98FA3&width=400&lines=Powered+by+cats+%F0%9F%90%BE+and+warm+food+%F0%9F%8D%9C" />
 </p>
 
 ## Hi! I'm **Samia** <img src="https://slackmojis.com/emojis/13136-paw_wave/download" width="35" />
